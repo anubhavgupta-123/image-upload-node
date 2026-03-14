@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Upload</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📷 Image Uploader</h1>
+    <p class="subtitle">Select an image and click upload</p>
+
+    <div class="upload-box">
+      <input type="file" id="imageInput" accept="image/*" />
+      <label for="imageInput" class="file-label">Choose Image</label>
+      <span id="fileName">No file chosen</span>
+    </div>
+
+    <button id="uploadBtn">Upload Image</button>
+
+    <p id="message"></p>
+
+    <img id="preview" alt="Uploaded Preview" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
